@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HomePage } from "@/components/home/home-page";
 
-const TITLE = "Kartik Singh — Founder of Woom | Digital Marketing Portfolio";
-const DESC = "Kartik Singh, Founder & Owner of Woom: Meta, Google & LinkedIn ads, SEO, social media content and WordPress, Shopify and custom websites. 8.7M+ people reached.";
+const TITLE = "Kartik Singh — Digital Marketer | Performance Marketing & SEO";
+const DESC = "Digital marketing portfolio of Kartik Singh: hands-on Meta, Google and LinkedIn ads, SEO, social content and web development experience, with 8.7M+ people reached.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -17,5 +17,5 @@ export const Route = createFileRoute("/")({
     ],
     links: [{ rel: "canonical", href: "/" }],
   }),
-  component: () => <HomePage variant="client" />,
+  component: () => <HomePage variant="job" />,
 });

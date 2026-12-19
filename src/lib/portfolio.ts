@@ -5,17 +5,10 @@ export type JobServicePath = `/job${ClientServicePath}`;
 export type ServiceLinkPath = ClientServicePath | JobServicePath;
 export type PortfolioHomePath = "/" | "/job";
 
-const JOB_PATHS: Record<ClientServicePath, JobServicePath> = {
-  "/paid-ads": "/job/paid-ads",
-  "/seo": "/job/seo",
-  "/social-media": "/job/social-media",
-  "/web-development": "/job/web-development",
-};
-
-export function portfolioHome(variant: PortfolioVariant): PortfolioHomePath {
-  return variant === "job" ? "/job" : "/";
+export function portfolioHome(_variant: PortfolioVariant): PortfolioHomePath {
+  return "/";
 }
 
-export function portfolioServicePath(variant: PortfolioVariant, path: ClientServicePath): ServiceLinkPath {
-  return variant === "job" ? JOB_PATHS[path] : path;
+export function portfolioServicePath(_variant: PortfolioVariant, path: ClientServicePath): ServiceLinkPath {
+  return path;
 }
